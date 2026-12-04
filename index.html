@@ -1,0 +1,53 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>主日媒體服務的 AI 專案｜南灣中華福音教會 SBCGC</title>
+<meta name="description" content="一位志工和 AI 助理一起，把南灣中華福音教會每週主日的媒體工作自動化：直播、投影片、詩歌、網站首頁、講道剪輯。一頁說明這個專案做了什麼。">
+<link rel="stylesheet" href="style.css"></head><body><main>
+<h1>主日媒體服務的 AI 專案</h1>
+<p class="muted">南灣中華福音教會（SBCGC）｜What the AI project does for our Sunday media</p>
+
+<p class="lead">2026 年 9 月起，一位志工和 AI 助理 Claude（Anthropic 公司的 AI）一起，把教會每週主日的媒體工作一步一步自動化：直播排程、主日投影片、詩歌整理、網站首頁，到直播後的講道剪輯。</p>
+<p>重複的整理、排版、核對交給系統；需要判斷、會公開出去的地方，仍然由牧師、師母和同工決定。</p>
+
+<h2>一週怎麼跑</h2>
+<div class="tablewrap"><table>
+<tr><th>時間</th><th>系統自動做的</th><th>由人決定的</th></tr>
+<tr><td class="when">週初</td><td>牧師寄出主日資訊信。系統讀信，排好 YouTube 直播（片名、說明、縮圖），記下講題、經文和金句。</td><td class="people">牧師寫信</td></tr>
+<tr><td class="when">選歌</td><td>領詩的同工回信選歌。系統整理本週詩歌、找出歌詞，做好附歌詞 PDF 的「詩歌信」草稿。</td><td class="people">同意後才寄給大家</td></tr>
+<tr><td class="when">校對</td><td>詩歌校對頁：同工在網頁上校對歌詞，改好的自動帶回系統；誰在什麼時候校對過，都留下紀錄。</td><td class="people">校對同工</td></tr>
+<tr><td class="when">週四</td><td>讀入程序表；中午把直播轉成公開，寄「直播已就緒」給大家。</td><td class="people">師母寄程序表</td></tr>
+<tr><td class="when">週五、六</td><td>做好主日投影片草稿：啟應經文、金句照牧師的信，詩歌每頁最多四行、字放大，坐後排也看得清楚。同工回信說哪裡要改，系統照信修改。</td><td class="people">投影片同工做正式版</td></tr>
+<tr><td class="when">週五、六</td><td>預填網站首頁「本週報告分享」：拿掉個人姓名和財務，日期寫清楚。</td><td class="people">首頁編輯審核後才更新</td></tr>
+<tr><td class="when">主日</td><td>主日崇拜直播。</td><td class="people">音控同工</td></tr>
+<tr><td class="when">兩週後</td><td>下載完整錄影備份，找出證道的開頭和結尾，挑出講員的縮圖。</td><td class="people">確認之後，才把直播剪成只留證道</td></tr>
+</table></div>
+
+<h2>幾個原則</h2>
+<ul>
+<li><b>會公開、不能復原的，一定由人點頭。</b>寄信給大家、更新網站首頁、剪輯 YouTube 影片，都要有人按同意。</li>
+<li><b>歌詞庫只新增、不覆蓋。</b>任何修改都另存一個新版本，原來的檔案不動。</li>
+<li><b>保護隱私。</b>網站上不放弟兄姊妹的名字和財務；代禱事項的名字改成「弟兄姊妹」。</li>
+<li><b>經文照牧師。</b>啟應經文、金句以牧師信上的為準。</li>
+</ul>
+
+<h2>不靠一台電腦</h2>
+<ul>
+<li>大部分的工作在雲端自動跑：雲端排程加上 Google 的 Apps Script。家裡的電腦關機，每週的流程照常。</li>
+<li>只有講道剪輯和短片需要家裡的電腦。</li>
+<li>意見箱：同工寄 email 給系統，一小時內會收到自動回條，並在答應的時間內回覆處理結果。</li>
+<li>看門狗：排程太久沒有動、或答應的事情逾時，會自動寄信通知。</li>
+<li>最壞的情況是整套系統停了：大家照以前的方式用 email、LINE 聯絡，主日照常進行。</li>
+</ul>
+
+<h2>幾個數字</h2>
+<div class="stats">
+<div class="stat"><b>約 850 首</b><span>詩歌庫，從共用雲端硬碟的投影片整理出來，同工逐首校對中</span></div>
+<div class="stat"><b>10 個</b><span>雲端排程，每天自動執行</span></div>
+<div class="stat"><b>近 20 件</b><span>11 月起從意見箱收到、處理完的改進建議</span></div>
+</div>
+
+<h2>用到的工具</h2>
+<p>Claude（Anthropic）：寫程式、每天的雲端排程、讀信整理。Google Apps Script、Gmail、Google 雲端硬碟、YouTube Data API：收信、存檔、排直播。python-pptx 做投影片；faster-whisper 在家用電腦上做語音轉文字，找出證道的開頭和結尾；ffmpeg 剪片。</p>
+
+<p class="muted">由教會的媒體志工和 Claude 一起製作。最後更新：2026-12-03。</p>
+<nav><a href="https://www.youtube.com/@sbcgc/streams">主日直播</a><a href="https://www.youtube.com/@sbcgc/shorts">短片</a><a href="https://www.sbcgc.org/">教會網站</a><a href="https://cms-ai-media.github.io/cms-media-studio/">姊妹專案：中文看世界</a><a href="https://cms-ai-media.github.io/strait-views/">姊妹專案：台海局勢</a></nav>
+</main></body></html>
