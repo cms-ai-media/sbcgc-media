@@ -14,7 +14,7 @@ th,td{border-bottom:1px solid var(--line);padding:8px 8px;text-align:left;vertic
 th{color:var(--muted);font-weight:600;font-size:14px;white-space:nowrap}
 td.when{white-space:nowrap;font-weight:600;color:var(--accent)}
 td.people{color:var(--muted);font-size:14px}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:12px 0}
 .stat{background:var(--soft);border-radius:8px;padding:12px 14px}
 .stat b{display:block;font-size:24px;line-height:1.2;color:var(--accent)}
 .stat span{font-size:14px;color:var(--muted)}
